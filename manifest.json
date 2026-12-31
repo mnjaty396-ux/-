@@ -3,7 +3,7 @@
  "name": "منصة إيمانية للشباب",
  "short_name": "منصة إيمانية",
  "description": "منصة إيمانية للشباب",
- "start_url": "./index.html",
+ "start_url": "./athar.html",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
